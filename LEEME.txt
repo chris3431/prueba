@@ -2,4 +2,8 @@ para instalar el proyecto debes seguir los siguientes pasos:
 
 1) Descargar xampp con la version de php 8.2.12 y con SQL de MariaDB 10.4.32
 
-2) Descargar el repo de github , levantar el apache , el mysql y listo
+2) Descargar el repositorio de github: https://github.com/chris3431/prueba
+
+3) Mover la carpeta "prueba" a C:/xampp/htdocs/
+
+4) Abrir el navegador a localhost/prueba/formulario.php
